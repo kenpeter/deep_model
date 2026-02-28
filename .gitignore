@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.env
+wandb/
+runs/
+videos/
+*.html
+*.json
